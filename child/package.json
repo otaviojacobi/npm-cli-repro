@@ -1,6 +1,6 @@
 {
-  "name": "child-package",
-  "version": "1.0.0",
+  "name": "child-package-repro",
+  "version": "1.0.3",
   "optionalDependencies": {
     "pg": "^8.16.3"
   }

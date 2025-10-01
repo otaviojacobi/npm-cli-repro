@@ -2,6 +2,6 @@
   "name": "parent-package",
   "version": "1.0.0",
   "dependencies": {
-    "child-package": "file:../child"
+    "child-package-repro": "1.0.3"
   }
 }
