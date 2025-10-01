@@ -1,0 +1,7 @@
+{
+  "name": "parent-package",
+  "version": "1.0.0",
+  "dependencies": {
+    "child-package": "file:../child"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "child-package",
+  "version": "1.0.0",
+  "optionalDependencies": {
+    "pg": "^8.16.3"
+  }
+}
